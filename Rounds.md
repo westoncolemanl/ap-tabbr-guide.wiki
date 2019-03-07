@@ -1,7 +1,7 @@
-**ADDING ROUNDS: **
+**ADDING ROUNDS:**
 * To add rounds, go to **Settings > Preliminary Rounds > + Add Round **
 
-**DELETING ROUNDS: **
+**DELETING ROUNDS:**
 * To delete rounds, go to **Settings > Preliminary Rounds**  and then click the Trash Icon beside the last round
  
 **UPDATING A ROUND:**
