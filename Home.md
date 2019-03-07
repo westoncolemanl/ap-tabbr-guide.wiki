@@ -7,6 +7,7 @@ Overview
 * [Break rounds](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Break-rounds)
 * [Deleting a tournament](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Deleting-a-tournament)
 * [Importing tournament information](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Importing-tournament-information)
+* [Conflicts](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Conflicts)
 * [Adjudicator test]
 * [Generating match ups]
 * [Motion]
