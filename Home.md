@@ -10,14 +10,14 @@ Overview
 * [Conflicts](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Conflicts)
 * [Adjudicator test](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Adjudicator-test)
 * [Generating match ups](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Generating-match-ups)
-* [Motion]
+* [Motion](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Motion)
 * [Timer](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Timer)
-* [Recorded debates]
+* [Recorded debates](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Recorded-debates)
 * [Publishing a round](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Publishing-a-round)
-* [Locking rounds]
-* [Ballots]
+* [Locking rounds](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Locking-rounds)
+* [Ballots](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Ballots)
 * [Managing break eligibility]
 * [Generating the breaks]
 * [Break rounds match ups]
-* [Publishing and hiding tabs]
+* [Publishing and hiding tabs](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Publishing-a-round)
 
