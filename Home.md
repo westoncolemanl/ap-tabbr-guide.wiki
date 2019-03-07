@@ -18,6 +18,6 @@ Overview
 * [Ballots](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Ballots)
 * [Managing break eligibility](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Managing-break-eligibility)
 * [Generating the breaks](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Generating-the-breaks)
-* [Break rounds match ups]
+* [Break rounds match ups](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Break-rounds-match-ups)
 * [Publishing and hiding tabs](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Publishing-a-round)
 
