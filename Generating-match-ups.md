@@ -15,7 +15,7 @@ To use the adjudicator test (if applicable) in allocating adjudicators, tick the
 
 Click “Next” to proceed
 
-FINALIZE MATCH UPS (5) SUBMIT MATCH UPS
+FINALIZE MATCH UPS SUBMIT MATCH UPS
 MANUALLY EDITING THE ALLOCATIONS - You may manually edit the allocations by drag and dropping the desired adjudicator to the desired room. You may also click the “+” under the panel to allocate an unallocated adjudicator
  TEAM ADJUDICATION HISTORY - You may also know the adjudication history of teams by hovering over them. 
 
@@ -29,7 +29,7 @@ ADD VENUES - You may also add new venues by clicking at “+ Add New Venues”
 
 Click “Next” once done. 
 
-FINALIZE AND (3) SUBMIT 
+FINALIZE AND SUBMIT 
 MANUALLY EDITING - You may manually edit the venue allocations by dragging and dropping the desired venue to the desired round.
 
 Once done you may submit the allocation by clicking “Next”
