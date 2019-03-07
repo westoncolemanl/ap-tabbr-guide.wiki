@@ -1,0 +1,1 @@
+To publish a round, go to the Results panel and click Publish results
