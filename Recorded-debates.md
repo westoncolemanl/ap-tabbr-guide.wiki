@@ -1,0 +1,1 @@
+To live stream a debate round, go to the  “Recorded debates” panel and click “+ Add video” select the room that would be streamed and input the stream’s url.
