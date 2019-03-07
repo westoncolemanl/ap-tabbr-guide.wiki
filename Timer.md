@@ -1,0 +1,1 @@
+To set the timer up, go to the Timer panel and you may select how many minutes the preparation time would be. Click “Start timer” to begin.
