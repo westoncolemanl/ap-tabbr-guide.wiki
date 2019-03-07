@@ -3,7 +3,7 @@ Overview
 * [General settings](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/General-settings)
 * [Administrators](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Administrators)
 * [Break categories](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Break-categories)
-* [Rounds]
+* [Rounds](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Rounds)
 * [Break rounds]
 * [Deleting a tournament]
 * [Importing tournament information]
