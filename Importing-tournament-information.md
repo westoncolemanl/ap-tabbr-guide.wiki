@@ -8,6 +8,6 @@ Export file as CSV
 Upload and save CSV file
 
 *Spreadsheet upload
-Click on **“Import using spreadsheet” **
+Click on **“Import using spreadsheet”**
 Copy your tournament institutions and paste it onto the spreadsheet
 Submit spreadsheet
