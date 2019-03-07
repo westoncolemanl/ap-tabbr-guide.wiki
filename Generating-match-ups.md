@@ -21,8 +21,8 @@ MANUALLY EDITING THE ALLOCATIONS - You may manually edit the allocations by drag
 
 Once you are done, you may click “Next” and it will submit the match ups
 
-	VENUE ALLOCATIONS
-	To allocate venues, go to Match ups > Venue allocations
+VENUE ALLOCATIONS
+To allocate venues, go to Match ups > Venue allocations
 SET VENUES THIS ROUND
 ENABLE AND DISABLE -  You may enable or disable venues for the round without removing them from the tournament. SImply click “Enable or Disable existing venues” 
 ADD VENUES - You may also add new venues by clicking at “+ Add New Venues”
