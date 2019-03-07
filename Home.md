@@ -13,7 +13,7 @@ Overview
 * [Motion]
 * [Timer](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Timer)
 * [Recorded debates]
-* [Publishing a round]
+* [Publishing a round](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Publishing-a-round)
 * [Locking rounds]
 * [Ballots]
 * [Managing break eligibility]
