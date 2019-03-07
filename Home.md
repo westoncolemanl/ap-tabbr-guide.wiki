@@ -9,7 +9,7 @@ Overview
 * [Importing tournament information](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Importing-tournament-information)
 * [Conflicts](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Conflicts)
 * [Adjudicator test](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Adjudicator-test)
-* [Generating match ups]
+* [Generating match ups](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Generating-match-ups)
 * [Motion]
 * [Timer]
 * [Recorded debates]
