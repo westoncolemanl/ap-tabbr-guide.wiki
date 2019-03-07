@@ -11,7 +11,7 @@ Overview
 * [Adjudicator test](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Adjudicator-test)
 * [Generating match ups](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Generating-match-ups)
 * [Motion]
-* [Timer]
+* [Timer](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Timer)
 * [Recorded debates]
 * [Publishing a round]
 * [Locking rounds]
