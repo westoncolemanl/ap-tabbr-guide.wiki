@@ -5,7 +5,7 @@ Overview
 * [Break categories](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Break-categories)
 * [Rounds](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Rounds)
 * [Break rounds](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Break-rounds)
-* [Deleting a tournament]
+* [Deleting a tournament](https://github.com/westoncolemanl/ap-tabbr-guide/wiki/Deleting-a-tournament)
 * [Importing tournament information]
 * [Adjudicator test]
 * [Generating match ups]
