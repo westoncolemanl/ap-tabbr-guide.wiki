@@ -1,5 +1,6 @@
 
-**IMPORTING INSTITUTIONS **
+**IMPORTING INSTITUTIONS**
+
 To Import institutions, go to **Participants and Venues > Institutions** and from there you may:
 * CSV upload
 Click on **“Download template”**
@@ -28,7 +29,8 @@ Copy the information of the debaters and paste it onto the spreadsheet
 Submit spreadsheet
 Check if it’s successful by looking at the Participants page.
 
-**IMPORTING ADJUDICATORS **
+**IMPORTING ADJUDICATORS**
+
 To Import institutions, go to **Participants and Venues > Adjudicators** and from there you may:
 * CSV upload
 Click on **“Download template”**
@@ -44,6 +46,7 @@ Copy the information of the adjudicators and paste it onto the spreadsheet
 Submit spreadsheet
 
 **IMPORTING VENUES**
+
 To Import institutions, go to **Participants and Venues > Venues** and from there you may:
 * CSV upload
 Click on “Download template”
